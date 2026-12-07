@@ -11,8 +11,10 @@ Cada grupo usa **su propio Supabase** (plan gratuito), así que tus datos solo l
 2. **Crea un proyecto** en [supabase.com](https://supabase.com) (plan gratuito).
 3. **Desactiva la confirmación por email:** *Authentication → Sign In / Providers → Email* → desactiva *Confirm email*.
 4. **Crea las tablas:** abre *SQL Editor*, pega todo el contenido de [`supabase/schema.sql`](supabase/schema.sql) y pulsa *Run*.
-5. **Copia tus claves:** en *Project Settings → API Keys* copia la **Project URL** y la **clave pública** (*anon* o *publishable*), en un editor de texto(bloc de notas
-word...).
+5. **Copia tus claves:**
+   - **Project URL** (empieza por `https://` y acaba en `.supabase.co`): pulsa el botón **Connect** de arriba del todo en el dashboard, o ve a *Project Settings → Data API*.
+   - **Clave pública** (empieza por `sb_publishable_`): *Project Settings → API Keys*.
+   ⚠️ Nunca uses la clave `secret` (`sb_secret_...`) ni la `service_role`.
    ⚠️ Nunca uses la clave `service_role` ni la `secret`.
 6. **Abre Juntos**, pega la URL y la clave, pulsa *Guardar* y crea tu usuario.
 7. Pulsa **Invitar** en el menú principal para mandar la invitación y que se pueda unir quien tenga el enlace.
