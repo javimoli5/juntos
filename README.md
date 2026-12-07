@@ -13,6 +13,8 @@ Cada grupo usa **su propio Supabase** (plan gratuito), así que tus datos solo l
 4. **Crea las tablas:** abre *SQL Editor*, pega todo el contenido de [`supabase/schema.sql`](supabase/schema.sql) y pulsa *Run*.
 5. **Copia tus claves:**
    - **Project URL** (empieza por `https://` y acaba en `.supabase.co`): pulsa el botón **Connect** de arriba del todo en el dashboard, o ve a *Project Settings → Data API*.
+     **IMPORTANTÍSIMO:** la project URL tiene que acabar si o si en .supabase.co. Si detras tiene algo como "rest/v1/" o parecido, no se copia, se copia la URL
+     hasta el **'.supabase.co'**
    - **Clave pública** (empieza por `sb_publishable_`): *Project Settings → API Keys*.
    ⚠️ Nunca uses la clave `secret` (`sb_secret_...`) ni la `service_role`.
    ⚠️ Nunca uses la clave `service_role` ni la `secret`.
