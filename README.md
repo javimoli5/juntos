@@ -1,6 +1,6 @@
 # Juntos
 
-App para la gestión de grupos de trabajo, familias, emigos...
+App para la gestión de grupos de trabajo, familias, amigos...
 
 Cada grupo usa **su propio Supabase** (plan gratuito), así que tus datos solo los ve tu grupo.
 
