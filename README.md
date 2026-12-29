@@ -17,7 +17,6 @@ Cada grupo usa **su propio Supabase** (plan gratuito), así que tus datos solo l
      hasta el **'.supabase.co'**
    - **Clave pública** (empieza por `sb_publishable_`): *Project Settings → API Keys*.
    ⚠️ Nunca uses la clave `secret` (`sb_secret_...`) ni la `service_role`.
-   ⚠️ Nunca uses la clave `service_role` ni la `secret`.
 6. **Abre Juntos**, pega la URL y la clave, pulsa *Guardar* y crea tu usuario.
 7. Pulsa **Invitar** en el menú principal para mandar la invitación y que se pueda unir quien tenga el enlace.
 
