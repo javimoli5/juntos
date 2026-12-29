@@ -10,7 +10,7 @@ Cada grupo usa **su propio Supabase** (plan gratuito), así que tus datos solo l
    Android te pedirá permiso para instalar desde el navegador: acéptalo.
 2. **Crea un proyecto** en [supabase.com](https://supabase.com) (plan gratuito).
 3. **Desactiva la confirmación por email:** *Authentication → Sign In / Providers → Email* → desactiva *Confirm email*.
-4. **Crea las tablas:** abre *SQL Editor*, pega todo el contenido de [`supabase/schema.sql`](supabase/schema.sql) y pulsa *Run*.
+4. **Crea las tablas:** abre *SQL Editor*, pega todo el contenido de [`supabase/schema.sql`](supabase/schema.sql) y pulsa *Run* > *RUN and Enable RSL*.
 5. **Copia tus claves:**
    - **Project URL** (empieza por `https://` y acaba en `.supabase.co`): pulsa el botón **Connect** de arriba del todo en el dashboard, o ve a *Project Settings → Data API*.
      **IMPORTANTÍSIMO:** la project URL tiene que acabar si o si en .supabase.co. Si detras tiene algo como "rest/v1/" o parecido, no se copia, se copia la URL
